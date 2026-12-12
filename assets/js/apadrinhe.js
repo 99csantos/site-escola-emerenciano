@@ -33,7 +33,7 @@ const POR_PAGINA = 12;
 
 const TEXTO_COTAS = {
   1: "1 cota já ajuda a manter essa criança na escola. Outros padrinhos e ofertas se somam ao seu apoio.",
-  2: "2 cotas dobram o seu apoio. Junto com outros padrinhos, você garante as aulas, as refeições e os projetos dessa criança.",
+  2: "2 cotas dobram o seu apoio. Junto com outros padrinhos, você garante as aulas, a alimentação e os projetos dessa criança.",
   3: "3 cotas cobrem uma parte importante do custo mensal dessa criança.",
   4: "4 cotas é o maior apoio por criança e cobre mais da metade do custo mensal dela.",
 };
